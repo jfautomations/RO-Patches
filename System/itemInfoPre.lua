@@ -68413,6 +68413,31 @@ tbl = {
 		ClassNum = 390,
 		costume = false
 	},
+	[538450] = {
+		unidentifiedDisplayName = "Hat",
+		unidentifiedResourceName = "Ä¸",
+		unidentifiedDescriptionName = {
+			"Unknown Item, can be identified by using a ^6666CCMagnifier^000000."
+		},
+		identifiedDisplayName = "pw2RO 2026 Simbang Gabi Santa Hat",
+		identifiedResourceName = "¾ç°¥·¡»êÅ¸¸ðÀÚ",
+		identifiedDescriptionName = {
+			"The pw2RO 2026 Simbang Gabi Santa Hat!",
+			"All Stats +1",
+			"Max HP +6%",
+			"Max SP +2%",
+			"Adds 2% atk speed and reduces casting speed by 2%",
+			"Class:^6666CC Headgear^000000",
+			"Defense:^0000FF 2^000000",
+			"Position:^6666CC Upper^000000",
+			"Weight:^009900 20^000000",
+			"Level Requirement:^009900 20^000000",
+			"Jobs:^6666CC All^000000"
+		},
+		slotCount = 0,
+		ClassNum = 390,
+		costume = false
+	},
 	[5385] = {
 		unidentifiedDisplayName = "Hat",
 		unidentifiedResourceName = "Ä¸",
